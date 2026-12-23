@@ -1,6 +1,6 @@
 {
     "name": "jy-metrics",
-    "version": "2.13.3",
+    "version": "2.13.4",
     "title": "Jy Metrics",
     "description": "Analytics, search performance, and page experience reports for Jyavani CMS.",
     "author": "Adam Muiz",
@@ -12,7 +12,7 @@
         "url": "https://jyavani.com/plugin-store",
         "slug": "jy-metrics"
     },
-    "icon": "icon.png",
+    "icon": "icon.svg",
     "permissions": [
         {
             "key": "plugin.jy-metrics.reports.read",
