@@ -326,7 +326,7 @@ $pluginSource = (string)file_get_contents($root . '/plugin.php');
 $manifest = json_decode((string)file_get_contents($root . '/plugin.json'), true, 512, JSON_THROW_ON_ERROR);
 $settingsSource = (string)file_get_contents($root . '/admin/settings.php');
 $refreshTool = (string)file_get_contents($root . '/tools/refresh-content-views.php');
-$check(($manifest['version'] ?? '') === '2.13.2' && ($manifest['requires']['jyavani'] ?? '') === '>=2.3.195', 'manifest uses the reviewed patch-release identity and Core requirement');
+$check(($manifest['version'] ?? '') === '2.13.3' && ($manifest['requires']['jyavani'] ?? '') === '>=2.3.195', 'manifest uses the reviewed patch-release identity and Core requirement');
 $check(!str_contains($pluginSource, 'function gsk_record_content_view')
     && !str_contains($pluginSource, 'ON DUPLICATE KEY UPDATE `entity_type`')
     && str_contains($pluginSource, "gsk_ga4_content_v1_")
